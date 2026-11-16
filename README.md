@@ -1,3 +1,10 @@
+<!-- embryo-brand -->
+# Embryo Screen Studio
+
+**Embryo Screen Studio** is Embryo-Zero's fork of [OpenScreen](https://github.com/siddharthvaddem/openscreen), made by Embryo Zero Backyard Data Center Corporation. Our changes are on the `embryo` branch; see [EMBRYO.md](EMBRYO.md), [LEGAL.md](LEGAL.md) and [CHANGES-EMBRYO.md](CHANGES-EMBRYO.md). The original project's README follows unchanged, with its authors' credits.
+
+---
+
 > [!Note]
 > OpenScreen is now archived and no longer maintained. if you are looking for something similar, checkout : https://github.com/getopenscreen/openscreen maintained by some folks, nice enough to continue this project in their own way.
 > 
